@@ -1,0 +1,21 @@
+{
+  "name": "supplier-matcher",
+  "version": "1.0.0",
+  "description": "LLM-powered product matching pipeline using Claude, Gemini embeddings, and PostgreSQL with pgvector",
+  "scripts": {
+    "setup": "ts-node src/db.ts",
+    "seed": "ts-node src/seed.ts",
+    "match": "ts-node src/match.ts"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.0",
+    "dotenv": "^16.5.0",
+    "pg": "^8.14.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.29",
+    "@types/pg": "^8.11.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  }
+}
